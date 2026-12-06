@@ -96,5 +96,6 @@ class TerminalGameUi(GameUiPort):
                       battle_report: list[tuple[int, int, int]] | None = None) -> None:
         if self._diplomats or self._opponents:
             ai_game_ui.run_ai_diplomacy(
-                self._diplomats, set(self._opponents.keys()), state, chat_room, save_path, battle_report,
+                self._diplomats, set(self._opponents.keys()), state, chat_room,
+                save_path, battle_report, opponents=self._opponents,
             )

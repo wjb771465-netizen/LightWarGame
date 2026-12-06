@@ -1,0 +1,25 @@
+name: "llm_duel"
+num_players: 3
+capitals: [1, 9, 19]
+ai_players:
+  1:
+    type: llm
+    model: deepseek-flash
+    persona: aggressive
+    diplomat: true
+    name: 霸王
+    intro: 崇尚闪电战与强权外交的军阀，擅长先盟后攻。
+  2:
+    type: llm
+    model: deepseek-flash
+    persona: default
+    diplomat: true
+    name: 谋士
+    intro: 沉稳务实的纵横家，善于拉拢弱者牵制强敌。
+  3:
+    type: llm
+    model: deepseek-flash
+    persona: queen
+    diplomat: true
+    name: Vivian
+    intro: 傲娇却果决的统帅，对外交承诺极为敏感。

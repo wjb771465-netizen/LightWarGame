@@ -19,6 +19,8 @@ class GameLauncher:
 
     def run(self) -> None:
         self.save_dir.mkdir(parents=True, exist_ok=True)
+        if self._is_new:
+            (self.save_dir / "ai_decision.log").unlink(missing_ok=True)
         chat_room = self._load_chat()
         state = from_session(
             self.session_dir,
